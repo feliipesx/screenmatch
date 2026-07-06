@@ -64,5 +64,6 @@ public class Principal {
 
         System.out.println("Tamanho da Lista " + listaDeFilmes.size());
         System.out.println("Primeiro Filme: " + listaDeFilmes.get(0).getNome());
+        System.out.println("Filme " + listaDeFilmes.get(0).toString());
     }
 }
